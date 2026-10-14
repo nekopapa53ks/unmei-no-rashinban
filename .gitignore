@@ -7,3 +7,6 @@ ios/DerivedData/
 *.xcuserstate
 .DS_Store
 Thumbs.db
+*.pdf
+*.mp4
+app_store_screenshots/

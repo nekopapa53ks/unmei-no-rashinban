@@ -1,10 +1,10 @@
-# App Review 返信用テキスト（Guideline 2.1 - Information Needed 対応）
+# App Review 返信・審査メモ用テキスト（Guideline 4.3(b) 対応 / Ver.2 再提出）
 
 ## 使い方
-1. 下の「英語本文」をそのままコピーして、App Store Connect の「App Review に返信」に貼り付ける
-2. 同じ本文を「App Review に関する情報」の「メモ」欄にも貼り付けて保存する（Appleから指示あり）
-3. 実機での画面録画を返信に添付する（録画のやり方は一番下）
-4. 返信後、ページ上部の「App Review に再提出」を押す（新しいビルドは不要）
+1. 新しいビルド（ビルド21以降）が TestFlight に出たら、バージョンのビルドを差し替える
+2. スクリーンショット・説明文・年齢制限（健康・ウェルネスの質問）を更新する
+3. 下の「英語本文」を ①「App Review に返信」 ②「App Review に関する情報」の「メモ」欄 の両方に貼る
+4. 再提出する
 
 ---
 
@@ -12,46 +12,29 @@
 
 Hello App Review Team,
 
-Thank you for your review. Below is the information you requested.
+Thank you for your feedback on Guideline 4.3(b). We have substantially redesigned the app. It is no longer a collection of fortune readings; it is now a daily self-reflection tool built around the user's own records.
 
-1. Screen recording
-A recording captured on a physical iPhone (latest iOS), starting from app launch, is attached. The app has no account registration, login or account deletion, no user-generated content, and no paid content or In-App Purchases, so those flows do not exist in the app.
+What is new in this build (1.0, build 21 or later)
+- Home: a daily compass screen with today's theme, and a "Today's Mission" feature. The user picks one small, concrete everyday action (or writes their own) and later marks it as done / partly done / not done.
+- Daily Log (記録 tab): the user records their mood (1-5), a category and a short note for any day. A streak counter is shown. Entries can be edited or deleted.
+- My Compass (分析 tab): a 30-day mood trend chart, averages by weekday and by category, and the mission completion rate.
+- "Divination vs. your own mood" (the key differentiator): the app compares the user's recorded mood with what each method (the tarot card drawn that day, the Four Pillars relation, biorhythm) indicated as a "tailwind" day vs. a "headwind" day, and shows which method, if any, actually correlates with the user's own life. It clearly states that results are for reference only and do not prove accuracy or causation.
+- Data management: all records are stored on the device only (no server, no account). Users can create a text backup, restore from it, or delete everything.
+The existing fortune features (today's fortune, omikuji, outfit, meals, event-day fortune, compatibility, 3-card tarot reading) are kept as the input to this loop.
 
-2. Purpose and target audience
-"運命の羅針盤" (Compass of Destiny) is a free, entertainment-only fortune-telling app (Japanese UI, age rating 13+). It combines tarot (22 Major Arcana cards), a simplified Four Pillars of Destiny (Bazi) calculation based on the user's birth date, and biorhythm to offer (a) quick daily readings (today's fortune, omikuji, lucky outfit, lucky meals, event-day fortune, compatibility) and (b) a deeper 3-card tarot reading (past / present / future) with a combined conclusion. It gives users a fun daily ritual and a prompt for reflecting on their decisions. An in-app disclaimer states that results are for entertainment purposes only.
+How to review (no login needed)
+The analysis needs several days of records, so please use the built-in sample data:
+1. Launch the app, tap "占いを始める", choose any birth date and gender, tap "はじめる →" (Home).
+2. Home: tap one of the mission buttons under "今日のミッション", then tap "達成" (done).
+3. Tap "今日を記録する" (or the "記録" tab), choose a mood, and tap "この内容で記録する".
+4. Tap the "分析" tab, then "サンプルデータを見る" (or on Home: "サンプルデータでマイ羅針盤を見てみる"). A banner shows that sample data is displayed; nothing is saved. Tap "終了" to leave sample mode.
+5. The "占う" tab contains the fortune features. A rewarded video ad (Google AdMob) may appear when tapping "結果を見る" and the tarot result buttons; if no ad is available the content is shown immediately. There are no ads in the mission, log or analysis features.
 
-3. How to access the main features (no login or sample files needed)
-a) Launch the app. iOS may show the App Tracking Transparency prompt (for ads); either choice works.
-b) On the opening screen, tap "占いを始める" (Start).
-c) Select any birth date (year / month / day dropdowns) and a gender, then tap "占いメニューへ →" (Go to fortune menu). The partner section is optional.
-d) Quick reading: tap "今日の運勢" (Today's fortune) -> tap the face-down card to flip it -> tap "結果を見る" (See result). The other menu buttons (開運おみくじ, 開運コーデ, 今日の開運ごはん, イベント参加の開運) work the same way. "簡易相性" (compatibility) requires the optional partner birth date.
-e) Full reading: tap "真剣タロット占い" at the bottom of the menu -> choose a topic under "何を占いますか？" -> tap "占いを始める" -> tap each of the three cards -> tap the buttons that appear in order ("タロット鑑定結果を見る", "四柱推命の鑑定を見る", "バイオリズムの鑑定を見る", "総合鑑定を見る") to reach the final conclusion.
-Note: a rewarded video ad (Google AdMob) may appear when tapping "結果を見る", "タロット鑑定結果を見る" and "総合鑑定を見る". If no ad is available, the content is shown immediately.
+Other information
+- Purpose: help users reflect on daily choices and moods, using divination as an optional prompt. For entertainment and self-reflection only; not medical advice.
+- External services: Google AdMob (banner and rewarded ads) with Apple's App Tracking Transparency prompt; iOS built-in speech synthesis for an optional read-aloud button. No backend servers, no authentication, no payment processors, no AI services.
+- No account registration, no user-generated content shared with others, no In-App Purchases.
+- Regional differences: none (the UI is Japanese only).
+- The tarot illustrations are the 1909 Rider-Waite-Smith Major Arcana artwork, which is in the public domain.
 
-4. External services
-- Google AdMob (Google Mobile Ads SDK): banner and rewarded video ads. Apple's App Tracking Transparency framework is used for the ad tracking prompt.
-- iOS built-in speech synthesis for the optional read-aloud button.
-- No backend servers, no authentication services, no payment processors, no AI services and no external data providers. All fortune calculations run on the device.
-
-5. Regional differences
-None. The app functions the same in all regions (the UI is Japanese only). Only the ads served by AdMob may vary by region.
-
-6. Regulated industry / protected material
-The app is not in a regulated industry. The tarot card illustrations are the classic Rider-Waite-Smith Major Arcana artwork (1909), which is in the public domain.
-
-Thank you.
-
----
-
-## 実機での画面録画のやり方（iPhone）
-1. 設定 > コントロールセンター で「画面収録」が追加されているか確認（なければ追加）
-2. ホーム画面からコントロールセンターを開き、画面収録ボタンを押す（3秒カウント後に開始）
-3. **アプリのアイコンをタップして起動するところから**録画する（Appleの指定：起動から始めること）
-4. 以下の流れを順番に操作する（1〜3分程度）
-   - オープニング →「占いを始める」
-   - 生年月日・性別を選択 →「占いメニューへ」
-   - 「今日の運勢」→ カードをタップ →「結果を見る」→ 結果表示
-   - 「占いメニューに戻る」→「真剣タロット占い」→ テーマ選択 →「占いを始める」
-   - 3枚のカードをタップ →「タロット鑑定結果を見る」→「四柱推命の鑑定を見る」→「バイオリズムの鑑定を見る」→「総合鑑定を見る」
-5. 画面収録ボタン（赤い表示）をもう一度押して停止 → 写真アプリに動画が保存される
-6. App Store Connect の返信画面に、その動画を添付する
+Thank you for your time.
